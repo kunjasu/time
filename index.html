@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>click the button for surprise</p>
+    <button onclick="myfunction()">click me</button>
+    <p id="hour"> </p>
+    <p id="greet"></p>
+    <script>
+        function myfunction(){
+            var greeting;
+            var time=new Date().getHours();
+            var cur=new Date().getMinutes();
+            
+            if (time<10){
+                greeting= "Good Morning";
+            }
+            else if (time>10<20){
+                greeting="Good Evening";
+            }
+            else{
+                greeting="Good Night";
+            }
+            document.getElementById("hour").innerHTML="current hour is"+time+":"+cur;
+            document.getElementById("greet").innerHTML=greeting
+            
+        }
+    </script>
+</body>
+</html>
